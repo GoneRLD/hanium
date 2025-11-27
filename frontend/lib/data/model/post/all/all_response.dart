@@ -1,0 +1,19 @@
+import 'package:alumni_developer/data/model/base_response.dart';
+import 'package:alumni_developer/data/model/post/article.dart';
+
+class AllResponse extends BaseResponse {
+  AllResponse(int code, String message,
+      {required this.count, required this.tagRank, required this.data})
+      : super(code: code, message: message);
+
+  int count;
+  List<String> tagRank;
+  List<Article> data;
+
+  AllResponse.fromJson(Map<String, dynamic> json)
+      : count = json['count'],
+        tagRank = List<String>.from(json['tagRank']),
+        data = List<Article>.from(
+            json['data'].map((x) => Article.fromJson(x))),
+        super.fromJson(json);
+}

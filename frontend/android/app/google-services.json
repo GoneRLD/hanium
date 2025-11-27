@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "122296061992",
+    "project_id": "alumni-d68d5",
+    "storage_bucket": "alumni-d68d5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122296061992:android:28bb324390ca0b22f6651d",
+        "android_client_info": {
+          "package_name": "com.ato.alumni_developer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "122296061992-ai77uji204622bnje74tatnljuqrr7e0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOC1LDrsLMQP-vT4qj64SAhgUsJ9vLmZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "122296061992-ai77uji204622bnje74tatnljuqrr7e0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
